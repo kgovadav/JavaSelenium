@@ -1,0 +1,20 @@
+# Maven build output
+target/
+
+# Allure test reports and results
+.allure/
+allure-results/
+allure-report/
+
+# IntelliJ IDEA user-specific files
+.idea/
+*.iml
+*.iws
+
+# Java compiled files & logs
+*.class
+*.log
+
+# OS-specific files (macOS/Windows)
+.DS_Store
+Thumbs.db
